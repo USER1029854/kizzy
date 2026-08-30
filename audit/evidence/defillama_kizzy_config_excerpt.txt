@@ -1,0 +1,10 @@
+17035:  "kizzy": {
+17036-    "methodology": "TVL is the total quantity of USDC held in the kizzy USDC vault.",
+17037-    "monad": {
+17038-      "owners": [
+17039-        "0x33Fa76352f1cDCaf030bD663b6582CF8167A4893"
+17040-      ],
+17041-      "tokens": [
+17042-        ADDRESSES.monad.USDC
+17043-      ]
+17044-    },

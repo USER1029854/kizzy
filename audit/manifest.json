@@ -1,0 +1,16 @@
+{
+  "target": "kizzy (DefiLlama slug)",
+  "chain": "Monad mainnet chainId 143",
+  "pinned_block": 100463230,
+  "reread_head": 100467254,
+  "claims": {
+    "KIZZY-VAULT-IS-EOA": {"claim":"DefiLlama Kizzy TVL = USDC in EOA 0x33Fa76352f1cDCaf030bD663b6582CF8167A4893; code size 0","evidence":["evidence/defillama_kizzy_config_excerpt.txt","evidence/LIVE_STATE.txt","evidence/src_kizzyvault.json"],"tag":"deployment"},
+    "TVL-72K": {"claim":"treasury USDC balance 72,424,296,170 (=$72,424.30) matches DefiLlama TVL","evidence":["evidence/LIVE_STATE.txt","evidence/defillama_updated.json"],"tag":"deployment"},
+    "TREASURY-ONLY-SWAPS": {"claim":"across 800 txs treasury only calls Permit2/UniversalRouter/USDC","evidence":["evidence/treasury_distinct_call_targets.txt","evidence/treasury_800tx_call_targets.txt","evidence/vault_txlist.json","evidence/vault_txlist_asc.json"],"tag":"deployment"},
+    "NONPOOL-FLOWS-EOA": {"claim":"non-swap USDC flows are with EOAs (aggregator 0x17d45117, payout 0xecf7a211); all code size 0","evidence":["evidence/treasury_nonpool_usdc_flows.txt"],"tag":"deployment"},
+    "MERKL-CANONICAL": {"claim":"0x3Ef3D8bA... is Angle canonical Merkl Distributor (ERC1967Proxy same addr on ETH mainnet), not Kizzy code","evidence":["evidence/src_3f0fa.json","src/distributor/"],"tag":"deployment"},
+    "ACCOUNTABLE-NOT-KIZZY": {"claim":"0x23b148d8 aHYPERLOOP vault belongs to Accountable Capital (projects/accountable/index.js), not Kizzy","evidence":["evidence/src_23b148.json","src/vault/"],"tag":"reference"},
+    "MESON-NOT-KIZZY": {"claim":"unverified impl 0x512fc515 is a Meson HTLC bridge (getShortCoinType/bondSwap/lock/release)","evidence":["evidence/impl_512_selectors.txt","evidence/impl_512fc515.hex"],"tag":"deployment"},
+    "PERMIT2-INFINITE": {"claim":"treasury USDC->Permit2 allowance is max uint256; ->Router is 0","evidence":["evidence/LIVE_STATE.txt"],"tag":"deployment"}
+  }
+}
