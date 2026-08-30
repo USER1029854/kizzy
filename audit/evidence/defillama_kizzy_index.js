@@ -1,0 +1,1 @@
+Couldn't find the requested file /projects/kizzy/index.js in DefiLlama/DefiLlama-Adapters.

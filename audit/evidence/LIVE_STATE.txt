@@ -1,0 +1,11 @@
+# Kizzy live-state evidence @ pinned block 100463230 (re-read head 100467254, no drift)
+## Kizzy USDC treasury/vault EOA 0x33Fa76352f1cDCaf030bD663b6582CF8167A4893
+code size (bytes): 0  [0 = EOA]
+USDC balance: 72424296170 [7.242e10]  (=$72,424.30)
+tx nonce (activity): 0x10b4
+distinct contracts ever called: Permit2(0x..2d473), UniversalRouter(0x0d97dc3), USDC(0x7547)  [see /tmp/targets.txt scan of 800 txs]
+USDC->Permit2 allowance: infinite (max uint256); USDC->Router allowance: 0
+## Merkl Distributor 0x3Ef3D8bA38EBe18DB133cEc108f4D14CE00Dd9Ae (Angle canonical)
+ETH-mainnet same address is ERC1967Proxy (proves canonical cross-chain shared infra)
+## DefiLlama anchor
+registries/sumTokens.js kizzy.monad.owners = [0x33Fa76352f1cDCaf030bD663b6582CF8167A4893], tokens=[USDC]
